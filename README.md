@@ -14,7 +14,7 @@
 | **[Pergamon](https://github.com/guzhane/pergamon)** | Self-contained, hyper-compressed offline web library designed to pack human knowledge onto a single USB drive and run in <64 MB RAM (Raspberry Pi Zero to homelab). | Rust, Axum, SQLite FTS5, Zstd/LZMA2, BLAKE3 |
 | **[erta.sh](https://github.com/guzhane/erta.sh)** | Interactive two-color pixel-art platformer portfolio (ordered dithering, mini-games, Gemini-powered Q&A NPC) with a full semantic HTML/plain mirror. | Astro, TypeScript, Cloudflare Workers, D1 |
 | **[Ember](https://github.com/guzhane/ember-kodi)** | Performance-first minimal skin for Kodi 21 targeting low-power SBCs (~19% idle CPU matching stock Estuary via static XML pre-building & on-demand Python + SQLite caching). | XML, Python, SQLite |
-| **[omarchy-msi-charge-limit](https://github.com/guzhane/omarchy-msi-charge-limit)** | Omarchy bar widget to set battery charge limits on MSI laptops unsupported by `msi-ec`. | QML, Linux |
+| **[Molarchy](https://github.com/guzhane/molarchy)** | Mole-style system cleaner and maintenance CLI for Arch Linux & Omarchy — scans 16 cache, log, snapshot, and leftover categories with fail-closed safety guardrails and Go TUI helpers (`analyze`, `status`). | Bash, Go, Bubble Tea, Linux |
 
 ---
 
